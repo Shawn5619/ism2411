@@ -1,19 +1,20 @@
 
 """
 ISM2411 Lab 13 — First DataFrame — Retail Sales Explorer
-Name: Shawn
 
-Self-Assessment
+self assesment
 
-1. A boolean filter checks each row and only keeps the rows
+#1 A boolean filter checks each row and only keeps the rows
 that match a condition.
 
-2. df["revenue"] selects one column as a Series.
+2 df["revenue"] selects one column as a Series.
 df[["revenue"]] selects one column as a DataFrame.
 
-3. Pandas makes it easier to organize, filter, and analyze
-large amounts of data without doing everything manually.
+3 Pandas makes it easier to organize filterand  analyze
+large amounts of data without doing everything manually
+
 """
+
 
 import pandas as pd
 
